@@ -1,0 +1,66 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosf
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+build/
+Build/
+*.log
+
+# Packages
+packages/
+*.nupkg
+project.lock.json
+
+# Rider
+.idea/
+*.iml
+
+# Resharper
+*.resharper
+*.dotSettings
+*.atfx
+
+# Misc
+*.pid
+*.vsdps
+*.vspscc
+*.vssscc
+*.bak
+*.rnd
+*.zip
+*.rar
+*.7z
+
+# Exclude all dlls, except those in the project's root for explicit inclusion
+# (e.g., if you have a local assembly you want to commit).
+*.dll
+!*.csproj
+!*.sln
+!*.cs
+!*.config
+!examen.dll # This is the main project dll, should be excluded from ignore only if it's meant to be committed, which usually is not the case for build outputs. I will keep it commented.
+
+# Exclude .exe files
+*.exe
+
+# Exclude database files
+*.mdf
+*.ldf
+*.sdf
+
+# Exclude test results
+TestResults/
+*.trx
+
+# Exclude generated files
+_ReSharper.*/
+*.DotSettings.user
